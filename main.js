@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function() {
       var monthly = loan * (mr * Math.pow(1 + mr, n)) / (Math.pow(1 + mr, n) - 1);
       var result = document.getElementById('calcResult');
       result.style.display = 'block';
-      result.querySelector('.amount').textContent = '월 ' + Math.round(monthly).toLocaleString() + '만원';
+      result.querySelector('.amount').textContent = '월 ' + Math.round(monthly).toLocaleString() + '원';
       result.querySelector('.detail').textContent =
         '분양가 ' + (price / 10000).toLocaleString() + '만원 | 대출 ' + Math.round(loan / 10000).toLocaleString() + '만원 | ' + rate + '% ' + years + '년';
     });

@@ -669,6 +669,7 @@ body { padding-bottom: 96px; }
   .hero { padding: 40px 0 36px; }
   .hero h1 { font-size: 1.5rem; }
   .property-grid { grid-template-columns: 1fr; }
+  .header { position: static; }
   .header-nav { width: 100%; justify-content: center; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .calc-grid { grid-template-columns: 1fr; }
